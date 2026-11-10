@@ -1,0 +1,60 @@
+# ===== Unity 多项目容器 · .gitignore =====
+# 注意：Unity 官方模板写的是 /[Ll]ibrary/（开头斜杠 = 只匹配根目录）
+# 本仓库是"多项目容器"，每个子目录都是独立 Unity 工程
+# 所以所有目录规则都必须加 **/ 前缀，否则子项目里的 Library 会全部提交上去
+
+# ---------- Unity 自动生成目录（每个子项目各有一份）----------
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+
+# ---------- IDE 与构建缓存 ----------
+**/.vs/
+**/.gradle/
+**/ExportedObj/
+**/.consulo/
+
+# ---------- Unity/VS 自动生成的工程文件 ----------
+**/*.csproj
+**/*.unityproj
+**/*.sln
+**/*.slnx
+**/*.suo
+**/*.tmp
+**/*.user
+**/*.userprefs
+**/*.pidb
+**/*.booproj
+**/*.svd
+**/*.pdb
+**/*.mdb
+**/*.opendb
+**/*.VC.db
+
+# ---------- Unity 生成的 meta 变体 ----------
+**/*.pidb.meta
+**/*.pdb.meta
+**/*.mdb.meta
+
+# ---------- 构建产物 ----------
+**/*.apk
+**/*.aab
+**/*.unitypackage
+**/*.app
+
+# ---------- Addressables ----------
+**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+**/[Aa]ssets/[Ss]treamingAssets/aa.meta
+**/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# ---------- 杂项 ----------
+**/sysinfo.txt
+**/crashlytics-build.properties
+**/.DS_Store
+Thumbs.db
